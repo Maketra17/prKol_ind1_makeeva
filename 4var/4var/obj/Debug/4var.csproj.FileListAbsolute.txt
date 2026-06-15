@@ -1,0 +1,10 @@
+C:\Users\Пользователь\Desktop\kollPoVar\4var\4var\bin\Debug\4var.exe.config
+C:\Users\Пользователь\Desktop\kollPoVar\4var\4var\bin\Debug\4var.exe
+C:\Users\Пользователь\Desktop\kollPoVar\4var\4var\bin\Debug\4var.pdb
+C:\Users\Пользователь\Desktop\kollPoVar\4var\4var\obj\Debug\4var.csproj.AssemblyReference.cache
+C:\Users\Пользователь\Desktop\kollPoVar\4var\4var\obj\Debug\_4var.Form1.resources
+C:\Users\Пользователь\Desktop\kollPoVar\4var\4var\obj\Debug\_4var.Properties.Resources.resources
+C:\Users\Пользователь\Desktop\kollPoVar\4var\4var\obj\Debug\4var.csproj.GenerateResource.cache
+C:\Users\Пользователь\Desktop\kollPoVar\4var\4var\obj\Debug\4var.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\Desktop\kollPoVar\4var\4var\obj\Debug\4var.exe
+C:\Users\Пользователь\Desktop\kollPoVar\4var\4var\obj\Debug\4var.pdb

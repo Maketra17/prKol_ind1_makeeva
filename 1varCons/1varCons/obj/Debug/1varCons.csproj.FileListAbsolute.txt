@@ -1,0 +1,7 @@
+C:\Users\Пользователь\Desktop\kollPoVar\1varCons\1varCons\bin\Debug\1varCons.exe.config
+C:\Users\Пользователь\Desktop\kollPoVar\1varCons\1varCons\bin\Debug\1varCons.exe
+C:\Users\Пользователь\Desktop\kollPoVar\1varCons\1varCons\bin\Debug\1varCons.pdb
+C:\Users\Пользователь\Desktop\kollPoVar\1varCons\1varCons\obj\Debug\1varCons.csproj.AssemblyReference.cache
+C:\Users\Пользователь\Desktop\kollPoVar\1varCons\1varCons\obj\Debug\1varCons.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\Desktop\kollPoVar\1varCons\1varCons\obj\Debug\1varCons.exe
+C:\Users\Пользователь\Desktop\kollPoVar\1varCons\1varCons\obj\Debug\1varCons.pdb
